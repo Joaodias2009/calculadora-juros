@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juros — Explicação</title>
+    <link rel="stylesheet" href="juros.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <a href="index.html" class="back-button">← Voltar</a>
+
+    <main class="container">
+        <header class="hero">
+            <h1>Juros Simples e Juros Compostos</h1>
+            <p class="lead">Entenda a diferença, veja as fórmulas e exemplos práticos.</p>
+        </header>
+
+        <section class="card">
+            <h2>Juros Simples</h2>
+            <p>Nos juros simples, o juro incide apenas sobre o capital inicial durante todo o período. É utilizado quando o acréscimo é sempre proporcional ao valor original.</p>
+
+            <div class="formula">
+                <div><strong>Fórmula do juro:</strong> J = C × i × t</div>
+                <div><strong>Montante:</strong> M = C + J = C × (1 + i × t)</div>
+            </div>
+
+            <div class="example">
+                <strong>Exemplo:</strong> C = 1000, i = 5% (0,05), t = 2 anos → J = 1000 × 0,05 × 2 = 100 → M = 1000 + 100 = 1100
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>Juros Compostos</h2>
+            <p>Nos juros compostos, os juros de cada período são incorporados ao capital, e nos períodos seguintes incidem sobre esse novo montante. É o modelo mais comum em investimentos e empréstimos.</p>
+
+            <div class="formula">
+                <div><strong>Fórmula do montante:</strong> M = C × (1 + i)<sup>t</sup></div>
+                <div><strong>Juro total:</strong> J = M − C</div>
+            </div>
+
+            <div class="example">
+                <strong>Exemplo:</strong> C = 1000, i = 5% (0,05), t = 2 anos → M = 1000 × (1,05)<sup>2</sup> = 1.102,50 → J = 102,50
+            </div>
+        </section>
+
+        <section class="card notes">
+            <h3>Dicas rápidas</h3>
+            <ul>
+                <li>Use juros simples para contas rápidas e curtos prazos.</li>
+                <li>Use juros compostos para simular investimentos e financiamentos reais.</li>
+                <li>Taxa `i` deve estar na mesma unidade de tempo de `t` (ex.: meses/anos).</li>
+            </ul>
+        </section>
+
+    </main>
+
+</body>
+
+</html>
